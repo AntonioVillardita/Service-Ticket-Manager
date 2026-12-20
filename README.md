@@ -10,155 +10,267 @@
 ![](preview%2010.png)
 ![](preview%2011.png)
 
-# Gestore Ticket
+# Service Ticket Manager
 
-## Descrizione
+## Description
 
-Il progetto personale più grande fatto ad oggi. Nasce dall'esigenza di un amico, proprietario di un negozio, con lo scopo di aiutarlo a gestire il grande flusso di dati dei clienti e Ticket da emettere con compilazione automatica in alcuni campi e semplificando tutto il resto rispetto al metodo tradizionale, ma soprattutto nell'ottica di migliorare la semplicità d'esecuzione. Sviluppato affiancando l'IA per velocizzare i tempi MA analizzando tutto SEMPRE attentamente.
+My largest personal project to date.
 
-## Esempio di Utilizzo
+This project originated from the needs of a friend who owns a retail business. The goal was to help him manage a large volume of customer records and service tickets, automating the completion of selected fields while simplifying the remaining operations compared to traditional methods.
 
-### Presentazione
+Above all, the application was designed to make the entire workflow easier, faster, and more intuitive.
 
-All'avvio l'App si presenta con vari campi, li spiegherò divisi in "***aree***" di utilizzo per rendere più intuitivo il funzionamento.
+Developed with AI assistance to speed up development, BUT with every part of the code carefully reviewed and analyzed throughout the process.
 
-### Diplay Modalità
+## Usage Example
 
-Sotto l'**Header** vedrete scritto "Nessuna Modalità in corso...", questa zona serve per mostrare in che ***modalità*** vi ritrovate, allo scopo di rendere ancora più ***intuitivo*** l'utilizzo e prevenire eventuali ***problemi***.  
-Tutte le voci mostrate sono:
+### Overview
 
-- Nessuna Modalità in corso...
-- Registrazione Dati Nuovo Cliente
-- Emissione Nuovo Ticket
-- Modifica Dati Cliente
-- Modifica Dati Ticket
+When launched, the application displays several input fields and controls. To make the workflow easier to understand, I'll explain them by dividing the interface into different functional areas.
 
-### Campi Anagrafici & Registrazione Nuovo Cliente
+### Mode Display
 
-Il ***corpo*** dell'App è composto da vari ***campi*** tra cui (in ordine): "Nome e Cognome", "Cellulare", "eMail", "Piva" e "Indirizzo", che sono i campi ***necessari*** SOLO per ***registrare*** i dati ***anagrafici*** del ***cliente*** (di cui obbligatori ***SOLO*** "Nome e Cognome" e "Cellulare").  
-Dopo aver inserito i dati ***Anagrafici*** del ***cliente***, noterete il ***cambio*** del nome sul ***Diplay Modalità***, e infatti potrete ***salvarli*** cliccando sull'unico tasto in alto che si illumina/accende con un alone di colore azzurro scuro/blu attorno, cioè il tasto Utente col + e la penna che serve per ***registrare*** i dati di un ***nuovo cliente***.
+Directly below the Header, you will find a display initially showing:
 
-### Ricerca & Modifica Dati Cliente Registrato
+No active mode...
 
-Dopo aver ***registrato*** il ***cliente***, lo si può ***cercare*** in alto a SX nella barra di ***ricerca*** "Ricerca Cliente Registrato". La ricerca è ***molto flessibile*** quindi accetta ***Numeri***, sia ***Maiuscole*** che ***Minuscole*** a prescindere da come lo abbiate scritto, e potrete digitare sia solo il nome che solo il cognome, anche scrivendo soltanto qualche lettera (e lo stesso vale per ***nomi di Aziende*** ecc...).  
-Dopo aver ***cliccato*** sul ***nome*** del cliente ***scelto***, tutti i suoi ***dati*** vengono inseriti nei campi ***Anagrafici*** (noterete il ***cambio*** del nome sul ***Diplay Modalità***) e adesso potrete fare ***qualsiasi modifica*** (ma ***SOLO*** nei campi ***Anagrafici***), dopo aver finito le modifiche desiderate, per ***confermarle*** dovrete ***cliccare*** l'unico tasto in alto che si illumina/accende con un alone di colore azzurro scuro/blu attorno, cioè il tasto Utente con il + e la penna che serve per ***modificare*** i ***dati*** di un ***cliente già registrato***.
+This area indicates which mode the application is currently operating in. Its purpose is to make the interface more intuitive and help prevent potential errors during operation.
 
-### Campi Emissione Ticket
+The available modes are:
 
-Il resto dei ***Campi*** del ***corpo*** ovvero "Oggetto", "Assegnatario", "Stato", "Richiesta", "Lavoro Svolto", "Acconto Cliente", "Totale da Pagare" sono i campi ***necessari*** per l'***Emissione del Ticket*** (di cui OBBLIGATORI "Oggetto", "Assegnatario", "Stato", poi "Richiesta" o "Lavoro Svolto", poi "Acconto Cliente" o "Totale da Pagare".  
-Per maggiore chiarezza: sia per "Richiesta" e "Lavoro Svolto" che per "Acconto Cliente" e "Totale da Pagare" è ***obbligatorio SOLO*** 1 dei 2 campi).  
-Dopo aver inserito i ***dati*** nei campi ***OBBLIGATORI***, noterete il ***cambio*** del nome sul ***Diplay Modalità***, e che il ***tasto*** in basso a DX con l'***icona occhio*** diventa ***cliccabile***, serve per mostrare l'***anteprima*** dei dati del ***ticket*** sottoforma di ***documento***, dove sulla DX avrete altri 3 tasti dove poter tornare a ***modificare*** i dati, ***stampare*** il documento in formato A4 (***confermando*** i dati inseriti ed ***emettendo*** il ***Ticket***), poi il tasto ***CONFERMA*** per emetterlo ***SENZA stamparlo***, oppure nella ***Home*** dell'App, in ***basso*** al ***centro*** noterete che si accende/illumina il ***tasto*** "TICKET" di colore ***blu***, dove ***cliccando*** serve per ***confermare*** il ***salvataggio*** dei ***dati Ticket*** e quindi anche la sua ***emissione***.  
-Ciò permette di ***inserire*** questi dati in una ***riga*** successiva ***ANCHE*** nel file "***Tutti_i_Ticket.xlsx***".
+- No active mode...
+- New Customer Registration
+- New Ticket Creation
+- Edit Customer Information
+- Edit Ticket Information
 
-### Cronologia Ticket
+### Customer Information Fields & New Customer Registration
 
-Cliccando sul ***tasto*** col ***simbolo Orologio*** in alto a DX, permette di aprire la ***finestra dello "Storico Ticket"***.  
-Questa finestra ***mostra*** TUTTI i ***Ticket già emessi***, con tutti i ***dati mostrati*** dalle omonime ***colonne***: "OGGETTO", "DATA" ecc...  
-In alto è presente una ***barra di ricerca flessibile*** come quella della ***Home***, con accanto un ***menù a tendina*** che funge da ***filtro ricerca*** in base allo ***Stato del Ticket*** (in modo da mostrare meno risultati).  
-La ***tabella*** dei ***Ticket*** è divisa in ***Pagine***, mostra ***10 Ticket per pagina*** infatti in basso sono presenti i ***tasti per la navigazione*** dove al ***centro*** viene specificato il ***n° Pagina***.  
+The main body of the application contains several input fields, listed in the following order:
+- Full Name
+- Mobile Phone
+- Email
+- VAT Number
+- Address
 
-Ogni ***riga*** è composta da 2 parti:
+These fields are used to register a customer's personal and business information.
 
-1. Cliccando su una ***qualunque*** parte della riga, ***esclusa l'ultima colonna***, permette di ***tornare*** nella Home per ***modificare*** i ***dati del ticket già emesso***.
-2. Mentre cliccando nell'***ultima colonna*** della ***riga*** del ***ticket*** scelto, sul ***tasto "anteprima"*** nella ***colonna "AZIONI"***, permette di ***visualizzarne*** i dati come un'***anteprima Documento di Stampa***, sempre con la possibilità di ***Stamparlo*** attraverso il ***tasto***.
+Only Full Name and Mobile Phone are mandatory for customer registration. All other fields are optional.
 
-### Backup Manuale & Automatico
+Once you start entering the customer's information, you will notice that the Mode Display automatically changes to indicate the current operation.
 
-L'App è munita anche della funzione di ***Backup***.  
-Si effettua sia ***Automaticamente*** 1 volta a ***Settimana*** (***Martedì***), sia ***Manualmente*** dal ***tasto*** in basso a SX nella ***Home*** (colonna di ***Dischi*** con piccolo ***orologio*** a DX) ogni volta che nasce l'esigenza.  
+You can then save the information by clicking the only button at the top that becomes highlighted with a dark blue glow: the User button, featuring a user icon with a plus sign and a pencil.
 
-Il ***Backup*** avviene creando la ***cartella "Backup_DB"*** nel seguente ***percorso***:  
-**"C:\Users\UTENTE\Music"**
+This button is used to register a new customer.
 
-e lo ***applica*** ai seguenti ***file***:
+### Searching & Editing Existing Customer Information
 
-1. **"Tutti_i_Ticket.xlsx"**
-2. **"clienti.db"**
-3. **"ticket.db"**
-4. **"counter_TKT.txt"**
+After registering a customer, you can search for them using the search bar located in the upper-left corner, labeled "Search Registered Customer".
 
-## Dettagli Struttura
+The search functionality is highly flexible:
+- Accepts numerical input.
+- Supports both uppercase and lowercase letters, regardless of how the information was originally entered.
+- Allows searching by first name only or last name only.
+- Supports partial matches, meaning you can search using just a few letters.
+- Also works with company names and other registered customer information.
 
-- ***Creazione*** dei seguenti file all'avvio (mostrati tramite finestra ***Popup***):
-    1. Cartella "file"
-    2. "clienti.db"
-    3. "ticket.db"
-    4. "counter_TKT.txt"
+Once you click the name of the desired customer, all their information is automatically loaded into the corresponding customer fields.
 
-- ***Dopo l'emissione del 1° ticket*** avviene:
-    1. ***Creazione*** del file "***Tutti_i_Ticket.xlsx***" all'interno della cartella "***files***"
-        - Che contiene la ***Cronologia/Storico*** in ***Excel*** di tutti i ***Ticket già emessi***.
+You will also notice that the Mode Display changes accordingly.
 
-- ***Creazione backup automatico settimanale*** (Martedì) e ***manuale dal tasto***, che avviene ***dopo*** la creazione della cartella "***Backup_DB***", dove viene ***creata*** nel percorso "***C:\Users\UTENTE\Music***", dove al suo interno ***crea*** i seguenti ***file***:
-    1. "Tutti_i_Ticket.xlsx"
-    2. "clienti.db"
-    3. "ticket.db"
-    4. "counter_TKT.txt"
+You can now make any desired changes, but ONLY to the customer's personal and business information.
 
-- ***Creazione*** del file "***ultimo_backup.txt***" nella ***cartella*** "***files***", ***dopo*** il ***primo backup manuale o automatico***
+After completing the modifications, click the highlighted User button at the top (the user icon with a plus sign and a pencil) to confirm and save the changes.
 
-- ***Inserisce*** i dati ***anagrafici*** del ***cliente*** in "***clienti.db***", mentre i dati dei ***Ticket*** li ***inserisce*** sia nel ***file Excel*** "***Tutti_i_Ticket.xlsx***" che nel ***file*** "***ticket.db***" per ***mostrarli*** nello ***Storico Ticket***, ***all'interno dell'App***
+This button now updates the information of an already registered customer rather than creating a new record.
 
-- Permette di ***mostrare l'Anteprima*** di un ***Ticket***, ***prima*** di emetterlo
+### Ticket Creation Fields
 
-- Permette di ***emettere un Ticket*** sia da 0 inserendo tutti i dati **manualmente**, che caricandoli dal database ***SOLO SE già presenti***
+The remaining fields in the main interface are dedicated to Ticket Creation:
+- Subject
+- Assigned To
+- Status
+- Customer Request
+- Work Performed
+- Customer Deposit
+- Total Amount Due
 
-- Permette sia di ***Caricare*** che ***Modificare*** i dati di un ticket ***già emesso***
+The mandatory fields follow these rules:
+- Subject, Assigned To, and Status are always required.
+- At least one of Customer Request or Work Performed must be completed.
+- At least one of Customer Deposit or Total Amount Due must be completed.
 
-- Permette sia di ***Caricare*** che ***Modificare*** i dati ***Anagrafici*** di un cliente ***già registrato***
+In other words, for each pair of fields, ONLY ONE of the two is mandatory.
 
-- Contiene una ***Tabella*** sullo ***Storico/Cronologia dei Ticket***, che mostra tutti i dati di tutti i Ticket già emessi.
+Once all required fields have been completed, you will notice that the Mode Display changes and the button in the bottom-right corner, featuring an eye icon, becomes clickable.
 
-## Installazione
+This button opens a document-style preview of the ticket, allowing you to review all the information before issuing it.
 
-***È necessario avere ESCLUSIVAMENTE LibreOffice o Microsoft Office e bisogna impostarlo come predefinito.***
+On the right-hand side of the preview window, you will find three additional buttons:
+1. Edit: Returns to the previous screen so you can modify the ticket information.
+2. Print: Prints the document in A4 format, confirms the entered information, and issues the ticket.
+3. CONFIRM: Issues the ticket without printing the document.
 
-***È obbligatoria la presenza del file "ticket_template.xlsx" nella cartella "files".***
+Alternatively, you can return to the application's Home screen and use the TICKET button located at the bottom center.
 
-**È richiesta la versione minima v3.7 di Python.**  
-[Aggiorna](https://www.python.org/downloads/)
+When this button becomes highlighted in blue, clicking it confirms the ticket data and completes the ticket issuance process without printing.
 
-**Se vuoi installare tutto contemporaneamente esegui questo nel terminale:**
+Once issued, the ticket information is also appended as a new row to the Tutti_i_Ticket.xlsx file.
+
+### Ticket History
+
+Clicking the Clock icon in the upper-right corner opens the Ticket History window.
+
+This window displays ALL previously issued tickets, including their corresponding information under the respective columns, such as:
+- SUBJECT
+- DATE
+- CUSTOMER
+- ASSIGNED TO
+- REQUEST NUMBER
+- STATUS
+- REQUEST
+- WORK PERFORMED
+- DEPOSIT
+- TOTAL
+
+At the top, you will find a flexible search bar similar to the one available on the Home screen.
+
+Next to it, there is a dropdown menu that acts as a search filter, allowing you to filter tickets by their current status and reduce the number of displayed results.
+
+The ticket table is divided into multiple pages, displaying 10 tickets per page.
+
+At the bottom of the window, you will find the navigation controls, with the current page number displayed in the center.
+
+Each ticket row has two different interaction areas:
+1. Ticket Editing: Clicking anywhere on a row, except for its last column, returns you to the Home screen and loads the selected ticket's information, allowing you to modify an already issued ticket.
+2. Ticket Preview: Clicking the Preview button in the last column, labeled ACTIONS, opens a document-style preview of the selected ticket. You can also print it directly using the available print button.
+
+### Manual & Automatic Backups
+
+The application also includes a dedicated Backup feature.
+
+Backups are performed in two ways:
+- Automatic Backup: Once a week, every Tuesday.
+- Manual Backup: Whenever needed, using the button located in the bottom-left corner of the Home screen. Its icon features a stack of disks with a small clock on the right.
+
+The backup process creates a folder named Backup_DB in the following directory:
+C:\Users\USERNAME\Music
+
+The following files are copied into that folder:
+1. Tutti_i_Ticket.xlsx
+2. clienti.db
+3. ticket.db
+4. counter_TKT.txt
+
+## Technical Structure
+
+The application automatically creates and manages several files and directories.
+
+### Initial File Creation
+
+When the application starts, it creates the following files and folders if they do not already exist. Their creation is reported through a popup notification:
+1. files – Main application data directory.
+2. clienti.db – Customer database.
+3. ticket.db – Ticket database.
+4. counter_TKT.txt – Ticket numbering counter.
+
+### Excel History File
+
+After the first ticket is issued, the application creates:
+
+Tutti_i_Ticket.xlsx
+
+This file is generated inside the files directory and contains the complete Excel history of all previously issued tickets.
+
+### Backup System
+
+The application supports both weekly automatic backups (every Tuesday) and manual backups through the dedicated button.
+
+The backup process creates the Backup_DB directory at:
+C:\Users\USERNAME\Music
+
+The following files are copied into it:
+1. Tutti_i_Ticket.xlsx
+2. clienti.db
+3. ticket.db
+4. counter_TKT.txt
+
+After the first successful manual or automatic backup, the application also creates:
+ultimo_backup.txt
+
+This file is stored inside the files directory and keeps track of the latest backup information.
+
+### Database Management
+
+Customer information is stored in:
+clienti.db
+
+Ticket information is stored in two separate locations:
+- ticket.db – Used by the application to retrieve and display tickets in the internal Ticket History.
+- Tutti_i_Ticket.xlsx – An Excel-based record containing all issued tickets.
+
+### Main Features
+
+- Ticket Preview: Allows you to preview a ticket as a document before officially issuing it.
+- New Ticket Creation: Allows you to create a ticket from scratch by manually entering all the required information.
+- Customer Data Retrieval: Allows you to load existing customer information directly from the database, provided the customer has already been registered.
+- Ticket Editing: Allows you to retrieve and modify information belonging to an already issued ticket.
+- Customer Information Editing: Allows you to retrieve and modify the personal and business information of an already registered customer.
+- Ticket History: Includes a dedicated table displaying all previously issued tickets and their corresponding information.
+- Excel Integration: Automatically maintains an Excel spreadsheet containing the complete history of issued tickets.
+- Automatic Backups: Performs scheduled weekly backups every Tuesday.
+- Manual Backups: Allows you to create backups whenever needed through the dedicated interface button.
+
+## Installation
+
+**IMPORTANT**: You must have Microsoft Office installed and configured as the default application for the supported spreadsheet and document operations.
+
+The ticket_template.xlsx file is **MANDATORY** and must be placed inside the files directory.
+
+**Python v3.11 or later is required.**  
+[Update](https://www.python.org/downloads/)
+
+**Install Everything at Once:**
 ```
 pip install customtkinter CTkMessagebox CTkTable PyMuPDF pywin32 openpyxl Pillow
 ```
 
-**Installa il Framework grafico moderno:**  
+**Install the CustomTkinter GUI framework:**  
 ```
 pip install customtkinter
 ```
 
-**Se ce l'hai già, aggiornala con:**
+**If you already have it installed, update it using:**
 ```
 pip install customtkinter --upgrade
 ```
 
-**Installa la Libreria "Pillow" per mostrare le icone e le anteprime dei documenti:**
+**Install Pillow to display icons and document previews:**
 ```
 pip install pillow
 ```
 
-**Installa la Libreria "CTkMessagebox" per permettere la comparsa delle finestre Popup di avviso evento:**
+**Install CTkMessagebox to display popup notifications and warning messages:**
 ```
 pip install CTkMessagebox
 ```
 
-**Installa la Libreria "CTkTable" per mostrare la griglia della Cronologia dei Ticket già emessi:**
+**Install CTkTable to display the ticket history table:**
 ```
 pip install CTkTable
 ```
 
-**Installa la Libreria "PyMuPDF" per permettere la conversione e lettura del file Excel in PDF, per mostrare le anteprime:**
+**Install PyMuPDF to handle PDF conversion and reading, allowing document previews to be displayed:**
 ```
 pip install PyMuPDF
 ```
 
-**Installa la Libreria "openpyxl" per permettere la lettura e scrittura sui file Excel:**
+**Install openpyxl to read and write Excel files:**
 ```
 pip install openpyxl
 ```
 
-**Installa la Libreria "pywin32" per permettere la lettura e conversione del file Excel in PDF e anche per dare l'input per la stampa:**
+**Install pywin32 to interact with Windows applications, handle Excel-to-PDF conversion, and send print commands:**
 ```
 pip install pywin32
 ```
